@@ -1,0 +1,6 @@
+torch
+scikit-learn
+pandas
+gradio
+huggingface_hub
+matplotlib
