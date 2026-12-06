@@ -118,10 +118,18 @@ VoltLife-FL/
 ## 🧠 Architecture Overview
 
 ### Physics-Informed Loss Function
-Instead of a pure data-driven MSE, our loss function $\mathcal{L}_{total}$ enforces physical degradation laws:
-$$ \mathcal{L}_{total} = \mathcal{L}_{MSE} + \lambda_1 \mathcal{L}_{monotonicity} + \lambda_2 \mathcal{L}_{Arrhenius} $$
+Instead of a pure data-driven MSE, our loss function $`\mathcal{L}_{total}`$ enforces physical degradation laws:
+
+```math
+\mathcal{L}_{total} = \mathcal{L}_{MSE} + \lambda_1 \mathcal{L}_{monotonicity} + \lambda_2 \mathcal{L}_{Arrhenius}
+```
+
 - **Monotonicity:** Penalizes the model if predicted RUL increases over time.
-- **Arrhenius Proxy:** Forces the model's predictions to correlate with cumulative thermal damage: $\int \exp(\frac{-E_a}{k_B T_j}) dt$.
+- **Arrhenius Proxy:** Forces the model's predictions to correlate with cumulative thermal damage:
+
+```math
+\int \exp\left(-\frac{E_a}{k_B T_j}\right) \mathrm{d}t
+```
 
 ### Federated Learning Setup
 We simulate 3 distinct "OEM Clients" using a regime-based non-IID split (sorting devices by average operating temperature). The server aggregates weights using `FedAvg` without ever seeing the raw telemetry data.
