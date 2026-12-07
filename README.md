@@ -12,7 +12,7 @@ Privacy-preserving Remaining Useful Life (RUL) prediction for IGBTs and SiC MOSF
 [![Flower](https://img.shields.io/badge/Federated-Flower-6f42c1.svg)](https://flower.ai/)
 [![Hugging Face Model](https://img.shields.io/badge/%F0%9F%A4%97%20Model-Hugging%20Face-yellow)](https://huggingface.co/rubandev/voltlife-fl-model)
 [![Hugging Face Space](https://img.shields.io/badge/%F0%9F%A4%97%20Demo-Gradio%20Space-orange)](https://huggingface.co/spaces/rubandev/VoltLife-FL-Demo)
-[![Paper](https://img.shields.io/badge/arXiv-coming%20soon-b31b1b.svg)](#citation)
+[![Paper](https://img.shields.io/badge/Paper-v0.1-b31b1b.svg)](assets/paper/REM_CL.pdf)
 
 [**Demo**](https://huggingface.co/spaces/rubandev/VoltLife-FL-Demo) ·
 [**Pre-trained Model**](https://huggingface.co/rubandev/voltlife-fl-model) ·
@@ -95,12 +95,12 @@ VoltLife-FL is evaluated on the [NASA IGBT Accelerated Aging dataset](https://da
 
 <table align="center">
   <tr>
-    <td align="center"><img src="assets/R2.png" alt="R² across the ablation configurations" width="100%"><br><sub><b>R²</b> (higher is better)</sub></td>
-    <td align="center"><img src="assets/RMSE.png" alt="RMSE across the ablation configurations" width="100%"><br><sub><b>RMSE</b> (lower is better)</sub></td>
+    <td align="center"><img src="assets/result/R2.png" alt="R² across the ablation configurations" width="100%"><br><sub><b>R²</b> (higher is better)</sub></td>
+    <td align="center"><img src="assets/result/RMSE.png" alt="RMSE across the ablation configurations" width="100%"><br><sub><b>RMSE</b> (lower is better)</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="assets/MAE.png" alt="MAE across the ablation configurations" width="100%"><br><sub><b>MAE</b> (lower is better)</sub></td>
-    <td align="center"><img src="assets/Prediction.png" alt="Predictions within 10% of ground truth" width="100%"><br><sub><b>Prediction accuracy</b>: predictions within 10% of ground truth</sub></td>
+    <td align="center"><img src="assets/result/MAE.png" alt="MAE across the ablation configurations" width="100%"><br><sub><b>MAE</b> (lower is better)</sub></td>
+    <td align="center"><img src="assets/result/Prediction.png" alt="Predictions within 10% of ground truth" width="100%"><br><sub><b>Prediction accuracy</b>: predictions within 10% of ground truth</sub></td>
   </tr>
 </table>
 
