@@ -12,7 +12,7 @@ Privacy-preserving Remaining Useful Life (RUL) prediction for IGBTs and SiC MOSF
 [![Flower](https://img.shields.io/badge/Federated-Flower-6f42c1.svg)](https://flower.ai/)
 [![Hugging Face Model](https://img.shields.io/badge/%F0%9F%A4%97%20Model-Hugging%20Face-yellow)](https://huggingface.co/rubandev/voltlife-fl-model)
 [![Hugging Face Space](https://img.shields.io/badge/%F0%9F%A4%97%20Demo-Gradio%20Space-orange)](https://huggingface.co/spaces/rubandev/VoltLife-FL-Demo)
-[![Paper](https://img.shields.io/badge/Paper-v0.1-b31b1b.svg)](assets/paper/VoltLife_FL.pdf)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24946454.svg)](https://doi.org/10.5281/zenodo.24946454)
 
 [**Demo**](https://huggingface.co/spaces/rubandev/VoltLife-FL-Demo) ·
 [**Pre-trained Model**](https://huggingface.co/rubandev/voltlife-fl-model) ·
@@ -233,10 +233,25 @@ VoltLife-FL/
 | Interactive demo | [Gradio Space](https://huggingface.co/spaces/rubandev/VoltLife-FL-Demo) |
 | Dataset | [NASA IGBT Accelerated Aging (PCoE)](https://data.nasa.gov/dataset/insulated-gate-bipolar-transistor-igbt-accelerated-aging) |
 | Model card | [`model_card.md`](model_card.md) |
-| Paper | arXiv preprint (coming soon) |
+| Paper | [DOI](https://doi.org/10.5281/zenodo.24946454) |
 
 
 ---
+
+## 📝 Citation
+
+If you use VoltLife-FL in your research, please cite:
+
+```bibtex
+@misc{rajajayaruban2026remcl,
+  title={VoltLife-FL: Physics-Informed Federated Learning for Power Electronics Prognostics},
+  author={Rajajayaruban, T},
+  year={2026},
+  publisher={Zenodo},
+  doi={10.5281/zenodo.24946454},
+  url={https://doi.org/10.5281/zenodo.24946454}
+}
+```
 
 ## Contributing
 
