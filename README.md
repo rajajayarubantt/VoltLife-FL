@@ -12,7 +12,7 @@ Privacy-preserving Remaining Useful Life (RUL) prediction for IGBTs and SiC MOSF
 [![Flower](https://img.shields.io/badge/Federated-Flower-6f42c1.svg)](https://flower.ai/)
 [![Hugging Face Model](https://img.shields.io/badge/%F0%9F%A4%97%20Model-Hugging%20Face-yellow)](https://huggingface.co/rubandev/voltlife-fl-model)
 [![Hugging Face Space](https://img.shields.io/badge/%F0%9F%A4%97%20Demo-Gradio%20Space-orange)](https://huggingface.co/spaces/rubandev/VoltLife-FL-Demo)
-[![Paper](https://img.shields.io/badge/Paper-v0.1-b31b1b.svg)](assets/paper/REM_CL.pdf)
+[![Paper](https://img.shields.io/badge/Paper-v0.1-b31b1b.svg)](assets/paper/VoltLife_FL.pdf)
 
 [**Demo**](https://huggingface.co/spaces/rubandev/VoltLife-FL-Demo) ·
 [**Pre-trained Model**](https://huggingface.co/rubandev/voltlife-fl-model) ·
